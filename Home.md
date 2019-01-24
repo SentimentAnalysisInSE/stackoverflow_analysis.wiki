@@ -4,4 +4,5 @@ We want to use IBM Personality Insights to analyze StackOverflow threads to see 
 
 ## Useful Links:
 [IBM Personality Insights Java API Github Repo](https://github.com/watson-developer-cloud/java-sdk)
+
 [SOTorrent Dataset - StackOverflow Data](https://empirical-software.engineering/projects/sotorrent/#)
